@@ -158,6 +158,18 @@ nav a:hover, .text-link:hover { color: var(--green); }
 .no-script-gallery { margin-top: 1rem; }
 .site-footer { padding-block: 1.8rem; }
 .site-footer p { color: var(--muted); }
+.footer-inner { flex-wrap: wrap; }
+.footer-links, .legal-languages { flex-wrap: wrap; gap: .6rem 1.4rem; }
+
+.legal { max-width: 72ch; padding-block: clamp(2.5rem, 6vw, 5rem); overflow-wrap: anywhere; }
+.legal h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); }
+.legal h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.legal h3 { margin-top: 1.6rem; }
+.legal p, .legal ul { margin-top: .65rem; }
+.legal ul { padding-inline-start: 1.4rem; }
+.legal li + li { margin-top: .35rem; }
+.legal-languages { margin-block: 1.25rem 2rem; }
+.legal section + section { margin-top: 2.5rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
 
 @media (max-width: 1000px) {
   .wrap { width: calc(100% - 3.5rem); }
@@ -178,7 +190,7 @@ nav a:hover, .text-link:hover { color: var(--green); }
   .hero-art::before { inset: 6px -5px -6px 6px; border-radius: 28px; }
   .hero-art > img { border-radius: 24px; }
   .island-feature img { aspect-ratio: 1.35; border-radius: 21px; }
-  .footer-inner { flex-wrap: wrap; column-gap: 1rem; row-gap: .6rem; }
+  .footer-inner { column-gap: 1rem; row-gap: .6rem; }
   .footer-inner p { width: 100%; order: 1; }
 }
 
