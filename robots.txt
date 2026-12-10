@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://emreyaldz.github.io/Adago-site/sitemap.xml

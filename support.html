@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf5e8">
+  <meta name="description" content="ADAGO hakkında sık sorulan sorulara göz atın veya destek ekibine yazın." data-i18n-content="supportDescription">
+  <title data-i18n="supportTitle">ADAGO — Destek</title>
+  <link rel="canonical" href="https://emreyaldz.github.io/Adago-site/support.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://emreyaldz.github.io/Adago-site/support.html">
+  <meta property="og:title" content="ADAGO — Destek" data-i18n-content="supportTitle">
+  <meta property="og:description" content="ADAGO hakkında sık sorulan sorulara göz atın veya destek ekibine yazın." data-i18n-content="supportDescription">
+  <meta property="og:image" content="https://emreyaldz.github.io/Adago-site/assets/island-quiet-cove.jpg">
+  <meta property="og:locale" content="tr_TR" data-i18n-content="locale">
+  <meta property="og:locale:alternate" content="en_US" data-i18n-content="alternateLocale">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ADAGO — Destek" data-i18n-content="supportTitle">
+  <meta name="twitter:description" content="ADAGO hakkında sık sorulan sorulara göz atın veya destek ekibine yazın." data-i18n-content="supportDescription">
+  <meta name="twitter:image" content="https://emreyaldz.github.io/Adago-site/assets/island-quiet-cove.jpg">
+  <script>
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem('adago-theme'); } catch {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#102823' : '#faf5e8';
+    })();
+  </script>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="preload" href="assets/fredoka.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a href="#icerik" class="skip" data-i18n="skip">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="ADAGO ana sayfa" data-i18n-aria-label="brandHome">
+        <img src="assets/icon.png" alt="" width="42" height="42">
+        <span>ADAGO</span>
+      </a>
+      <button class="header-control menu-toggle" type="button" hidden aria-expanded="false" aria-controls="main-nav" aria-label="Menü" data-i18n-aria-label="menu"><span aria-hidden="true">☰</span></button>
+      <nav id="main-nav" aria-label="Ana menü" data-i18n-aria-label="navigation">
+        <a href="index.html#nasil" data-i18n="how">Nasıl oynanır?</a>
+        <a href="index.html#oyun-modlari" data-i18n="modes">Oyun modları</a>
+        <a href="index.html#adalar" data-i18n="islands">Adalar</a>
+        <a href="support.html" data-i18n="support">Destek</a>
+        <a class="nav-play" href="index.html#mini-oyun" data-i18n="play">Mini oyunu dene</a>
+      </nav>
+      <div class="header-controls" hidden>
+        <div class="language-controls" role="group" aria-label="Site dili" data-i18n-aria-label="language">
+          <button class="header-control" type="button" data-language="tr" lang="tr" aria-label="Türkçe" aria-pressed="true">TR</button>
+          <span aria-hidden="true">|</span>
+          <button class="header-control" type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <button class="header-control theme-toggle" type="button" aria-label="Koyu tema" data-i18n-aria-label="theme" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      </div>
+      <a href="index.html#mini-oyun" class="button button-small header-cta" data-i18n="play">Mini oyunu dene</a>
+    </div>
+  </header>
+  <main id="icerik" class="wrap legal support" tabindex="-1">
+      <section data-lang="tr" lang="tr">
+        <h1>Destek</h1>
+        <p>Size nasıl yardımcı olabiliriz? 1–2 iş günü içinde yanıt veriyoruz.</p>
+        <form class="support-form" novalidate>
+          <div class="support-field">
+            <label for="support-name-tr">Adınız (isteğe bağlı)</label>
+            <input id="support-name-tr" name="name" autocomplete="name">
+          </div>
+          <div class="support-field">
+            <label for="support-email-tr">E-posta adresiniz (zorunlu)</label>
+            <input id="support-email-tr" name="email" type="email" autocomplete="email" required aria-describedby="email-error-tr">
+            <p id="email-error-tr" class="field-error" role="status"></p>
+          </div>
+          <div class="support-field">
+            <label for="support-message-tr">Mesajınız (zorunlu)</label>
+            <textarea id="support-message-tr" name="message" rows="5" required aria-describedby="message-error-tr"></textarea>
+            <p id="message-error-tr" class="field-error" role="status"></p>
+          </div>
+          <div>
+            <div class="consent-row">
+              <input id="support-consent-tr" name="consent" type="checkbox" required aria-describedby="privacy-link-tr consent-error-tr">
+              <label for="support-consent-tr">Gizlilik Politikası’nı okudum (zorunlu).</label>
+            </div>
+            <a id="privacy-link-tr" href="privacy.html">Gizlilik Politikası</a>
+            <p id="consent-error-tr" class="field-error" role="status"></p>
+          </div>
+          <button class="button" type="submit" disabled>E-posta taslağını aç</button>
+        </form>
+        <p>Dilerseniz doğrudan yazın: <a href="mailto:adago.support@gmail.com">adago.support@gmail.com</a>.</p>
+        <h2>Sık sorulan sorular</h2>
+        <details>
+          <summary>Hesap olmadan oynayabilir miyim?</summary>
+          <p>Evet. Misafir olarak başlarsınız. Dereceli oyun, sıralama tablosu, arkadaşlar ve reklamları kaldırma satın alması için Profil sekmesinden Google veya Apple hesabınızı bağlamanız gerekir.</p>
+        </details>
+        <details>
+          <summary>Nasıl oynanır?</summary>
+          <p>Bir kelime yazın. Ada kelimeyi kabul eder ya da geri çevirir. İpuçlarından gizli kuralı bulup tahmin edin.</p>
+          <ul>
+            <li>Sistem Adası: Pratik ve Dereceli.</li>
+            <li>Serbest Ada: Bir arkadaşınızla oda kodu kullanarak oynayın.</li>
+            <li>Günlük Ada: Her gün bir kural.</li>
+            <li>Ada Sakini: Aynı cihazda oynayın, telefonu sırayla birbirinize verin.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Reklamları nasıl kaldırırım?</summary>
+          <p>Profil → Hesap → “Reklamları kaldır” yolunu izleyin. Bu, bağlı hesabınıza tanımlanan tek seferlik bir satın almadır. Yeni cihazda “Satın almaları geri yükle” seçeneğini kullanın. İadeler Apple ve Google’ın mağaza kurallarına tabidir.</p>
+        </details>
+        <details>
+          <summary>MMR ve ligler ne anlama gelir?</summary>
+          <p>Dereceli maç sonuçları MMR puanınızı değiştirir. Ligler Bronz, Gümüş, Altın, Elmas ve Efsane’dir. MMR ve liglerin parasal değeri yoktur.</p>
+        </details>
+        <details>
+          <summary>Hangi diller destekleniyor?</summary>
+          <p>Uygulama 14 dilde kullanılabilir. Çevrimiçi maçlar için eşleşme dillerinizi seçebilirsiniz.</p>
+        </details>
+        <details>
+          <summary>Bir oyuncuyu nasıl bildiririm?</summary>
+          <p>Arkadaşlar bölümünde oyuncunun menüsünü veya bildirme seçeneğini kullanın. Bildirimler incelenir. Oyuncuları engelleyebilirsiniz.</p>
+        </details>
+        <details>
+          <summary>Hesabımı nasıl silerim?</summary>
+          <p><a href="account-deletion.html">Hesap ve veri silme</a> adımlarını izleyin.</p>
+        </details>
+        <details>
+          <summary>Bir hata buldum. Ne yapmalıyım?</summary>
+          <p>Formu kullanarak hatanın görüldüğü ekranı, hatayı tekrarlama adımlarını, cihaz modelini ve işletim sistemi sürümünü gönderin.</p>
+        </details>
+        <p><a href="privacy.html">Gizlilik politikası</a> · <a href="terms.html">Kullanım şartları</a></p>
+      </section>
+      <section data-lang="en" lang="en">
+        <h1>Support</h1>
+        <p>How can we help? We reply within 1–2 business days.</p>
+        <form class="support-form" novalidate>
+          <div class="support-field">
+            <label for="support-name-en">Name (optional)</label>
+            <input id="support-name-en" name="name" autocomplete="name">
+          </div>
+          <div class="support-field">
+            <label for="support-email-en">Email address (required)</label>
+            <input id="support-email-en" name="email" type="email" autocomplete="email" required aria-describedby="email-error-en">
+            <p id="email-error-en" class="field-error" role="status"></p>
+          </div>
+          <div class="support-field">
+            <label for="support-message-en">Message (required)</label>
+            <textarea id="support-message-en" name="message" rows="5" required aria-describedby="message-error-en"></textarea>
+            <p id="message-error-en" class="field-error" role="status"></p>
+          </div>
+          <div>
+            <div class="consent-row">
+              <input id="support-consent-en" name="consent" type="checkbox" required aria-describedby="privacy-link-en consent-error-en">
+              <label for="support-consent-en">I have read the Privacy Policy (required).</label>
+            </div>
+            <a id="privacy-link-en" href="privacy.html">Privacy Policy</a>
+            <p id="consent-error-en" class="field-error" role="status"></p>
+          </div>
+          <button class="button" type="submit" disabled>Open email draft</button>
+        </form>
+        <p>You can also email us directly at <a href="mailto:adago.support@gmail.com">adago.support@gmail.com</a>.</p>
+        <h2>Frequently asked questions</h2>
+        <details>
+          <summary>Can I play without an account?</summary>
+          <p>Yes. You start as a guest. For ranked play, the leaderboard, friends and the Remove ads purchase, link a Google or Apple account from the Profile tab.</p>
+        </details>
+        <details>
+          <summary>How do I play?</summary>
+          <p>Enter a word. The island accepts or rejects it. Use the clues to work out the hidden rule and make a guess.</p>
+          <ul>
+            <li>System Island: Practice and Ranked.</li>
+            <li>Free Island: Play with a friend using a room code.</li>
+            <li>Daily Island: One rule a day.</li>
+            <li>Island Resident: Play on the same device and pass the phone.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>How do I remove ads?</summary>
+          <p>Go to Profile → Account → “Remove ads”. This is a one-time purchase tied to your linked account. On a new device, use “Restore purchases”. Refunds follow Apple’s and Google’s store rules.</p>
+        </details>
+        <details>
+          <summary>What do MMR and leagues mean?</summary>
+          <p>Ranked results change your MMR. The leagues are Bronze, Silver, Gold, Diamond and Legend. MMR and leagues have no monetary value.</p>
+        </details>
+        <details>
+          <summary>Which languages are supported?</summary>
+          <p>The app is available in 14 languages. You choose your matching languages for online matches.</p>
+        </details>
+        <details>
+          <summary>How do I report a player?</summary>
+          <p>Use the player’s menu in Friends or the report option. Reports are reviewed. You can also block players.</p>
+        </details>
+        <details>
+          <summary>How do I delete my account?</summary>
+          <p>Follow the <a href="account-deletion.html">account and data deletion</a> steps.</p>
+        </details>
+        <details>
+          <summary>I found a bug. What should I do?</summary>
+          <p>Use the form to send the affected screen, the steps to reproduce the issue, your device model and your operating system version.</p>
+        </details>
+        <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></p>
+      </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ADAGO ana sayfa" data-i18n-aria-label="brandHome">
+            <img src="assets/icon.png" alt="" width="42" height="42">
+            <span>ADAGO</span>
+          </a>
+          <p data-i18n="footerDescription">iOS ve Android için bir kelime ve mantık oyunu.</p>
+          <a href="mailto:adago.support@gmail.com">adago.support@gmail.com</a>
+        </div>
+        <nav class="footer-links" aria-labelledby="footer-pages">
+          <h2 id="footer-pages" data-i18n="pages">Sayfalar</h2>
+          <a href="index.html#nasil" data-i18n="how">Nasıl oynanır?</a>
+          <a href="index.html#oyun-modlari" data-i18n="modes">Oyun modları</a>
+          <a href="index.html#adalar" data-i18n="islands">Adalar</a>
+          <a href="support.html" data-i18n="support">Destek</a>
+          <a href="index.html#indir" data-i18n="download">İndir</a>
+        </nav>
+        <nav class="footer-links" aria-labelledby="footer-legal">
+          <h2 id="footer-legal" data-i18n="legal">Yasal</h2>
+          <a href="privacy.html" data-i18n="privacy">Gizlilik Politikası</a>
+          <a href="terms.html" data-i18n="terms">Kullanım Şartları</a>
+          <a href="account-deletion.html" data-i18n="deletion">Hesap Silme</a>
+          <a href="cookie-policy.html" data-i18n="cookies">Çerez Politikası</a>
+        </nav>
+      </div>
+      <p class="footer-bottom" data-i18n="copyright">© 2026 ADAGO · Emre Yaldız. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+</body>
+</html>

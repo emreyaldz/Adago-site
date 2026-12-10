@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf5e8">
+  <meta name="description" content="ADAGO hesabınızı ve verilerinizi nasıl silebileceğinizi öğrenin." data-i18n-content="account-deletionDescription">
+  <title data-i18n="account-deletionTitle">ADAGO — Hesap ve veri silme</title>
+  <link rel="canonical" href="https://emreyaldz.github.io/Adago-site/account-deletion.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://emreyaldz.github.io/Adago-site/account-deletion.html">
+  <meta property="og:title" content="ADAGO — Hesap ve veri silme" data-i18n-content="account-deletionTitle">
+  <meta property="og:description" content="ADAGO hesabınızı ve verilerinizi nasıl silebileceğinizi öğrenin." data-i18n-content="account-deletionDescription">
+  <meta property="og:image" content="https://emreyaldz.github.io/Adago-site/assets/island-quiet-cove.jpg">
+  <meta property="og:locale" content="tr_TR" data-i18n-content="locale">
+  <meta property="og:locale:alternate" content="en_US" data-i18n-content="alternateLocale">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ADAGO — Hesap ve veri silme" data-i18n-content="account-deletionTitle">
+  <meta name="twitter:description" content="ADAGO hesabınızı ve verilerinizi nasıl silebileceğinizi öğrenin." data-i18n-content="account-deletionDescription">
+  <meta name="twitter:image" content="https://emreyaldz.github.io/Adago-site/assets/island-quiet-cove.jpg">
+  <script>
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem('adago-theme'); } catch {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#102823' : '#faf5e8';
+    })();
+  </script>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="preload" href="assets/fredoka.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a href="#icerik" class="skip" data-i18n="skip">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="ADAGO ana sayfa" data-i18n-aria-label="brandHome">
+        <img src="assets/icon.png" alt="" width="42" height="42">
+        <span>ADAGO</span>
+      </a>
+      <button class="header-control menu-toggle" type="button" hidden aria-expanded="false" aria-controls="main-nav" aria-label="Menü" data-i18n-aria-label="menu"><span aria-hidden="true">☰</span></button>
+      <nav id="main-nav" aria-label="Ana menü" data-i18n-aria-label="navigation">
+        <a href="index.html#nasil" data-i18n="how">Nasıl oynanır?</a>
+        <a href="index.html#oyun-modlari" data-i18n="modes">Oyun modları</a>
+        <a href="index.html#adalar" data-i18n="islands">Adalar</a>
+        <a href="support.html" data-i18n="support">Destek</a>
+        <a class="nav-play" href="index.html#mini-oyun" data-i18n="play">Mini oyunu dene</a>
+      </nav>
+      <div class="header-controls" hidden>
+        <div class="language-controls" role="group" aria-label="Site dili" data-i18n-aria-label="language">
+          <button class="header-control" type="button" data-language="tr" lang="tr" aria-label="Türkçe" aria-pressed="true">TR</button>
+          <span aria-hidden="true">|</span>
+          <button class="header-control" type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <button class="header-control theme-toggle" type="button" aria-label="Koyu tema" data-i18n-aria-label="theme" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      </div>
+      <a href="index.html#mini-oyun" class="button button-small header-cta" data-i18n="play">Mini oyunu dene</a>
+    </div>
+  </header>
+  <main id="icerik" class="wrap legal" tabindex="-1">
+      <section data-lang="tr" lang="tr">
+        <h1>Hesap ve veri silme</h1>
+        <p>Son güncelleme: <time datetime="2026-12-10">10 Aralık 2026</time></p>
+        <h2>Uygulamada hesabınızı silme</h2>
+        <ol>
+          <li>ADAGO’yu açın.</li>
+          <li>Alttaki <strong>Profil</strong> sekmesine dokunun.</li>
+          <li><strong>Hesap</strong> bölümünü açın.</li>
+          <li><strong>Hesabı sil</strong> seçeneğine dokunup işlemi onaylayın.</li>
+        </ol>
+        <p>Google veya Apple hesabınız bağlıysa uygulama güvenlik için önce tekrar giriş yapmanızı isteyebilir.</p>
+        <p>Misafir hesabınızı da uygulamada aynı adımlarla silebilirsiniz. Uygulamayı kaldırmak tek başına sunucudaki verileri silmez.</p>
+        <h2>Kalıcı olarak silinen veriler</h2>
+        <ul>
+          <li>Hesabınız ve giriş bağlantınız</li>
+          <li>Profiliniz (kullanıcı adı, etiket, avatar, ayarlar ve ülke)</li>
+          <li>İstatistikler, MMR, lig ve maç geçmişi</li>
+          <li>Günlük Ada ilerlemesi</li>
+          <li>Arkadaşlıklar, arkadaşlık istekleri ve engellemeler</li>
+          <li>Gönderdiğiniz oyuncu bildirimleri</li>
+          <li>Bildirim tercihleri ve anlık bildirim belirteçleri</li>
+          <li>Bizdeki satın alma ve kullanım hakkı kayıtları</li>
+          <li>Cihazdaki yerel veriler</li>
+        </ul>
+        <h2>Saklanan kayıtlar</h2>
+        <ul>
+          <li>Maç, rakibinizin geçmişinde profilinizle bağlantısı kaldırılmış olarak kalır.</li>
+          <li>Apple ve Google kendi satın alma kayıtlarını kendi politikalarına göre saklar.</li>
+          <li>Yedi günden eski sunucu görev günlükleri otomatik olarak silinir.</li>
+        </ul>
+        <h2>Uygulamaya erişemiyor musunuz?</h2>
+        <p>Hesabınıza bağlı e-posta adresinden <a href="mailto:adago.support@gmail.com">adago.support@gmail.com</a> adresine yazın. Kullanıcı adınızı ve etiketinizi (ör. Emre#4821) ekleyin. Hesabınızı 30 gün içinde silip e-postayla onaylarız.</p>
+      </section>
+      <section data-lang="en" lang="en">
+        <h1>Account and data deletion</h1>
+        <p>Last updated: <time datetime="2026-12-10">10 December 2026</time></p>
+        <h2>Delete your account in the app</h2>
+        <ol>
+          <li>Open ADAGO.</li>
+          <li>Tap the <strong>Profile</strong> tab at the bottom.</li>
+          <li>Open the <strong>Account</strong> section.</li>
+          <li>Tap <strong>Delete account</strong> and confirm.</li>
+        </ol>
+        <p>If you linked a Google or Apple account, the app may ask you to sign in again for security.</p>
+        <p>You can delete a guest account using the same steps. Uninstalling the app alone does not delete data from our servers.</p>
+        <h2>What is permanently deleted</h2>
+        <ul>
+          <li>Your account and sign-in link</li>
+          <li>Your profile (username, tag, avatar, settings and country)</li>
+          <li>Statistics, MMR, league and match history</li>
+          <li>Daily Island progress</li>
+          <li>Friendships, friend requests and blocks</li>
+          <li>Reports you filed</li>
+          <li>Notification preferences and push tokens</li>
+          <li>Purchase and entitlement records on our side</li>
+          <li>Local data on the device</li>
+        </ul>
+        <h2>What is retained</h2>
+        <ul>
+          <li>The match stays in your opponent’s history without a link to your profile.</li>
+          <li>Apple and Google keep their own purchase records under their policies.</li>
+          <li>Server job logs older than seven days are purged automatically.</li>
+        </ul>
+        <h2>Can’t access the app?</h2>
+        <p>Email <a href="mailto:adago.support@gmail.com">adago.support@gmail.com</a> from the address linked to your account. Include your username and tag (e.g. Emre#4821). We delete your account within 30 days and confirm by email.</p>
+      </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ADAGO ana sayfa" data-i18n-aria-label="brandHome">
+            <img src="assets/icon.png" alt="" width="42" height="42">
+            <span>ADAGO</span>
+          </a>
+          <p data-i18n="footerDescription">iOS ve Android için bir kelime ve mantık oyunu.</p>
+          <a href="mailto:adago.support@gmail.com">adago.support@gmail.com</a>
+        </div>
+        <nav class="footer-links" aria-labelledby="footer-pages">
+          <h2 id="footer-pages" data-i18n="pages">Sayfalar</h2>
+          <a href="index.html#nasil" data-i18n="how">Nasıl oynanır?</a>
+          <a href="index.html#oyun-modlari" data-i18n="modes">Oyun modları</a>
+          <a href="index.html#adalar" data-i18n="islands">Adalar</a>
+          <a href="support.html" data-i18n="support">Destek</a>
+          <a href="index.html#indir" data-i18n="download">İndir</a>
+        </nav>
+        <nav class="footer-links" aria-labelledby="footer-legal">
+          <h2 id="footer-legal" data-i18n="legal">Yasal</h2>
+          <a href="privacy.html" data-i18n="privacy">Gizlilik Politikası</a>
+          <a href="terms.html" data-i18n="terms">Kullanım Şartları</a>
+          <a href="account-deletion.html" data-i18n="deletion">Hesap Silme</a>
+          <a href="cookie-policy.html" data-i18n="cookies">Çerez Politikası</a>
+        </nav>
+      </div>
+      <p class="footer-bottom" data-i18n="copyright">© 2026 ADAGO · Emre Yaldız. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+</body>
+</html>
